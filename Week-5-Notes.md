@@ -1,1 +1,1 @@
-I have created a git repo and added a file to it called hello.sh(https://github.com/MatthewE2001/CSI230-Demo/blob/main/hello.sh)
+I have created a git repo and added a file to it called [hello.sh](https://github.com/MatthewE2001/CSI230-Demo/blob/main/hello.sh)
